@@ -21,8 +21,9 @@ Install NumPy in the Python environment you use to run `src/prepare_chr9.py` and
 
 ```shell
 python -m pip install numpy
+```
 
-# 1. Generate the Chromosome 9 Exon Table
+## 1. Generate the Chromosome 9 Exon Table
 Place these two original files in data/raw/, keeping their original filenames:
 - Homo_sapiens.GRCh38.dna.chromosome.9.fa.gz (the GRCh38 chromosome 9 sequence)
 - Homo_sapiens.GRCh38.112.chr.gtf.gz (the Ensembl 112 GRCh38 annotation)
@@ -34,7 +35,7 @@ The script generates data/processed/chr9_exons.tsv and displays the number of ex
 
 If the output file already exists, the script will stop. To regenerate it, rename the old table first to keep a copy.
 
-# 2. Per-base labeling and sequence preprocessing for chromosome 9
+## 2. Per-base labeling and sequence preprocessing for chromosome 9
 
 This step uses src/prepare_chr9.py to generate a label for every base on chromosome 9 of GRCh38 based on exon coordinates. Positions that fall within any annotated exon are labeled 1 while all other positions are labeled 0. The script splits the DNA sequence and labels into non-overlapping 100 kbp segments at the same positions and one-hot encodes the DNA in the order A, C, G, T. Uncertain bases such as N are encoded as [0, 0, 0, 0].
 

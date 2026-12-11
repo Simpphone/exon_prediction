@@ -1,6 +1,6 @@
 experiment,status,epochs_completed,best_epoch,val_pr_auc,val_precision,val_recall
 exp_001_baseline,completed,20,19,0.27038440108299255,0.8319740295410156,0.09529346227645874
-exp_002_threshold_tuning,planned,,,,,
-exp_003_weighted_bce_5,planned,,,,,
-exp_004_weighted_bce_10,planned,,,,,
-exp_005_focal_loss,planned,,,,,
+exp_002,planned,,,,,
+exp_003,planned,,,,,
+exp_004,planned,,,,,
+exp_005,planned,,,,,
